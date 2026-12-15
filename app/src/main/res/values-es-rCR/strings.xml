@@ -43,7 +43,6 @@
     <string name="btn_cancel">Cancelar</string>
     <string name="btn_clear">Limpiar</string>
     <string name="providers_btn_edit">Editar</string>
-    <string name="providers_btn_location">Ver ubicación</string>
     <string name="providers_btn_delete">Eliminar</string>
 
 
@@ -55,10 +54,33 @@
     <string name="msg_request_sent">Solicitud enviada al proveedor.</string>
     <string name="msg_attachment_required">Por favor adjunta el archivo del pedido.</string>
 
-    <string name="add_provider_id">ID del proveedor *</string>
+    <string name="add_provider_id">ID del proveedor</string>
     <string name="msg_provider_updated">Proveedor actualizado correctamente.</string>
     <string name="msg_provider_not_found">No se encontró el proveedor.</string>
-    <string name="msg_provider_duplicate">Ya existe un proveedor con ese ID.</string>
+    <string name="msg_photo_saved">Foto guardada.</string>
+    <string name="providers_btn_photo">Foto</string>
+    <string name="add_provider_btn_map">Abrir mapa</string>
+    <string name="msg_map_not_available">No hay una aplicación para abrir el mapa.</string>
+    <string name="providers_btn_orders">Pedidos pendientes (%1$d)</string>
+    <string name="orders_title">Pedidos</string>
+    <string name="orders_empty">No hay pedidos en esta lista.</string>
+    <string name="orders_btn_complete">Marcar como recibido</string>
+    <string name="orders_label_provider">Proveedor: %1$s</string>
+    <string name="orders_label_dueDate">Fecha de entrega: %1$s</string>
+    <string name="orders_label_attachment">Adjunto: %1$s</string>
+    <string name="btn_back">Regresar</string>
+    <string name="dialog_complete_question">¿Este pedido ya fue recibido?</string>
+    <string name="msg_order_completed">Pedido marcado como recibido.</string>
+    <string name="orders_tab_pending">Pendientes</string>
+    <string name="orders_tab_received">Recibidos</string>
+    <string name="orders_tab_cancelled">Cancelados</string>
+    <string name="orders_label_status">Estado: %1$s</string>
+    <string name="orders_btn_cancel">Cancelar pedido</string>
+    <string name="dialog_cancel_order_question">¿Desea cancelar este pedido?</string>
+    <string name="msg_order_cancelled">Pedido cancelado.</string>
+    <string name="photo_dialog_title">Foto del proveedor</string>
+    <string name="photo_option_camera">Tomar foto</string>
+    <string name="photo_option_gallery">Elegir de la galería</string>
 
     <string name="dialog_title">Confirmación</string>
     <string name="dialog_update_question">¿Deseas actualizar el proveedor?</string>

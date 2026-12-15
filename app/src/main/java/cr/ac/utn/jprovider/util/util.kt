@@ -5,10 +5,20 @@ import android.content.Context
 import android.content.Intent
 import cr.ac.utn.jprovider.R
 
+const val EXTRA_MESSAGE_ID = "cr.ac.utn.jprovider.Id"
+const val ORDER_STATUS_PENDING = "PENDING"
+const val ORDER_STATUS_RECEIVED = "RECEIVED"
+const val ORDER_STATUS_CANCELLED = "CANCELLED"
+
 class util {
     companion object {
-        fun OpenActivity(context: Context, classActivity: Class<*>) {
-            val objIntent = Intent(context, classActivity)
+        fun OpenActivity(
+            context: Context,
+            classActivity: Class<*>,
+            extraName: String = "",
+            value: String? = null
+        ) {
+            val objIntent = Intent(context, classActivity).apply { putExtra(extraName, value) }
             context.startActivity(objIntent)
         }
 
