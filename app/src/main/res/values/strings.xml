@@ -1,7 +1,7 @@
 <resources>
     <string name="app_name">JProvider</string>
 
-    <!-- Pantalla de login -->
+    <!-- Login screen -->
     <string name="login_header">Home > Sign In</string>
     <string name="login_title">Sign In</string>
     <string name="login_subtitle">Access your account and manage your providers from a single place.</string>
@@ -18,12 +18,12 @@
     <string name="login_btn_create_account">Create an account</string>
     <string name="header_home">Home</string>
 
-    <!-- Pantalla de lista de proveedores -->
+    <!-- Providers list screen -->
     <string name="providers_title">Providers</string>
     <string name="providers_search">Search provider</string>
     <string name="providers_btn_add">Add provider</string>
 
-    <!-- Pantalla de enviar solicitud -->
+    <!-- Send request screen -->
     <string name="request_title">Send Request</string>
     <string name="request_label_subject">Subject *</string>
     <string name="request_label_dueDate">Desired Delivery Date *</string>
@@ -35,7 +35,7 @@
     <string name="request_section_details">Order Details</string>
 
 
-    <!-- Pantalla de agregar proveedor -->
+    <!-- Add provider screen -->
     <string name="add_provider_title">Add Provider</string>
     <string name="add_provider_name">Provider Name *</string>
     <string name="add_provider_contact">Contact Person *</string>
@@ -48,10 +48,9 @@
     <string name="btn_cancel">Cancel</string>
     <string name="btn_clear">Clear</string>
     <string name="providers_btn_edit">Edit</string>
-    <string name="providers_btn_location">View location</string>
     <string name="providers_btn_delete">Delete</string>
 
-    <!-- Pantallas de toast message -->
+    <!-- Toast messages -->
     <string name="msg_required_fields">Please fill in all required fields.</string>
     <string name="msg_invalid_login">Invalid username or password.</string>
     <string name="msg_welcome">Welcome to JProvider!</string>
@@ -59,4 +58,38 @@
     <string name="msg_provider_deleted">Provider deleted.</string>
     <string name="msg_request_sent">Request sent to the provider.</string>
     <string name="msg_attachment_required">Please attach the order file.</string>
+
+    <string name="add_provider_id">Provider ID</string>
+    <string name="msg_provider_updated">Provider updated successfully.</string>
+    <string name="msg_provider_not_found">Provider not found.</string>
+    <string name="msg_photo_saved">Photo saved.</string>
+    <string name="providers_btn_photo">Photo</string>
+    <string name="add_provider_btn_map">Open map</string>
+    <string name="msg_map_not_available">There is no app to open the map.</string>
+    <string name="providers_btn_orders">Pending orders (%1$d)</string>
+    <string name="orders_title">Orders</string>
+    <string name="orders_empty">There are no orders in this list.</string>
+    <string name="orders_btn_complete">Mark as received</string>
+    <string name="orders_label_provider">Provider: %1$s</string>
+    <string name="orders_label_dueDate">Delivery date: %1$s</string>
+    <string name="orders_label_attachment">Attachment: %1$s</string>
+    <string name="btn_back">Back</string>
+    <string name="dialog_complete_question">Was this order received?</string>
+    <string name="msg_order_completed">Order marked as received.</string>
+    <string name="orders_tab_pending">Pending</string>
+    <string name="orders_tab_received">Received</string>
+    <string name="orders_tab_cancelled">Cancelled</string>
+    <string name="orders_label_status">Status: %1$s</string>
+    <string name="orders_btn_cancel">Cancel order</string>
+    <string name="dialog_cancel_order_question">Do you want to cancel this order?</string>
+    <string name="msg_order_cancelled">Order cancelled.</string>
+    <string name="photo_dialog_title">Provider photo</string>
+    <string name="photo_option_camera">Take photo</string>
+    <string name="photo_option_gallery">Choose from gallery</string>
+
+    <string name="dialog_title">Confirmation</string>
+    <string name="dialog_update_question">Do you want to update the provider?</string>
+    <string name="dialog_delete_question">Do you want to delete the provider?</string>
+    <string name="dialog_yes">Yes</string>
+    <string name="dialog_no">No</string>
 </resources>

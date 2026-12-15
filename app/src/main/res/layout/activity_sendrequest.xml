@@ -1,11 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".SendRequestActivity">
+
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="24dp">
 
     <TextView
         android:id="@+id/tvTitle_sendrequest"
@@ -70,6 +75,15 @@
         tools:text="+506 6276 7884" />
 
     <TextView
+        android:id="@+id/tvProviderAddress_sendrequest"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvProviderPhone_sendrequest"
+        tools:text="175 este del restaurante Hong Kong" />
+
+    <TextView
         android:id="@+id/tvSectionDetails_sendrequest"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -79,7 +93,7 @@
         android:textSize="18sp"
         android:textStyle="bold"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/tvProviderPhone_sendrequest" />
+        app:layout_constraintTop_toBottomOf="@+id/tvProviderAddress_sendrequest" />
 
     <TextView
         android:id="@+id/tvLabelSubject_sendrequest"
@@ -226,3 +240,4 @@
         app:layout_constraintTop_toTopOf="@+id/btnCancel_sendrequest" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
